@@ -76,7 +76,7 @@ def _bootstrap_session() -> None:
         st.session_state["active_meta"] = meta
         st.session_state["active_issues"] = issues
         st.session_state["active_val_summary"] = summary
-        st.session_state["active_bundle"] = load_saved_model_bundle(meta["dataset_name"])
+        st.session_state["active_bundle"] = None
         st.session_state["current_page"] = "1. Welcome / Landing"
         st.session_state["bootstrapped"] = True
 
@@ -120,7 +120,7 @@ def main() -> None:
                 st.session_state["active_meta"] = meta
                 st.session_state["active_issues"] = issues
                 st.session_state["active_val_summary"] = summary
-                st.session_state["active_bundle"] = load_saved_model_bundle(meta["dataset_name"])
+                st.session_state["active_bundle"] = None
                 st.rerun()
 
         page_names = list(PAGES.keys())
