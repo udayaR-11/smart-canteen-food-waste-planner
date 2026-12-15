@@ -1,0 +1,40 @@
+"""Database package for Smart Canteen Food Waste Planner (ML-05)."""
+from database.db import Base, engine, get_session, init_db, reset_db
+from database.models import (
+    MenuItem,
+    ServiceRecord,
+    UploadRecord,
+    ValidationIssue,
+    CampusEvent,
+    CorrectionAudit,
+    ModelRun,
+    ForecastRecord,
+    RecommendationRecord,
+    OverrideRecord,
+    WasteLogEntry,
+    ScenarioRecord,
+    TestResultRecord,
+    SurpriseDayRecord,
+)
+
+__all__ = [
+    "Base",
+    "engine",
+    "get_session",
+    "init_db",
+    "reset_db",
+    "MenuItem",
+    "ServiceRecord",
+    "UploadRecord",
+    "ValidationIssue",
+    "CampusEvent",
+    "CorrectionAudit",
+    "ModelRun",
+    "ForecastRecord",
+    "RecommendationRecord",
+    "OverrideRecord",
+    "WasteLogEntry",
+    "ScenarioRecord",
+    "TestResultRecord",
+    "SurpriseDayRecord",
+]

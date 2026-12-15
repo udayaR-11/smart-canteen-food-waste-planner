@@ -1,0 +1,57 @@
+[
+  {
+    "dataset_id": "canteen_3months_synthetic",
+    "dataset_name": "Campus Canteen (3 Months \u2014 Synthetic)",
+    "file_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\datasets\\canteen_3months_synthetic.csv",
+    "source": "Transparent Synthetic Campus Canteen Generator (ML-05)",
+    "source_url": "Local synthetic generator (services/dataset_service.py)",
+    "license_info": "MIT / Educational Use (Synthetic)",
+    "is_synthetic": true,
+    "supports_waste_metrics": true,
+    "duration_label": "3 Months (90 days)"
+  },
+  {
+    "dataset_id": "canteen_6months_synthetic",
+    "dataset_name": "Campus Canteen (6 Months / 26 Weeks \u2014 Synthetic)",
+    "file_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\datasets\\canteen_6months_synthetic.csv",
+    "source": "Transparent Synthetic Campus Canteen Generator (ML-05 Core 16+ Weeks)",
+    "source_url": "Local synthetic generator (services/dataset_service.py)",
+    "license_info": "MIT / Educational Use (Synthetic)",
+    "is_synthetic": true,
+    "supports_waste_metrics": true,
+    "duration_label": "6 Months (180 days)"
+  },
+  {
+    "dataset_id": "canteen_12months_synthetic",
+    "dataset_name": "Campus Canteen (12 Months Full Academic Year \u2014 Synthetic)",
+    "file_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\datasets\\canteen_12months_synthetic.csv",
+    "source": "Transparent Synthetic Campus Canteen Generator (ML-05 Annual)",
+    "source_url": "Local synthetic generator (services/dataset_service.py)",
+    "license_info": "MIT / Educational Use (Synthetic)",
+    "is_synthetic": true,
+    "supports_waste_metrics": true,
+    "duration_label": "12 Months (365 days)"
+  },
+  {
+    "dataset_id": "bakery_pos_real_6months",
+    "dataset_name": "Edinburgh Bakery POS Transactions (~5.5 Months \u2014 Real Public Data)",
+    "file_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\datasets\\bakery_pos_real_6months.csv",
+    "source": "The Bread Basket (BreadBasket_DMS.csv) via prasertcbs/basic-dataset",
+    "source_url": "https://github.com/prasertcbs/basic-dataset/blob/master/BreadBasket_DMS.csv",
+    "license_info": "CC0: Public Domain",
+    "is_synthetic": false,
+    "supports_waste_metrics": false,
+    "duration_label": "~5.5 Months (Oct 2016 \u2013 Apr 2017)"
+  },
+  {
+    "dataset_id": "restaurant_pos_real_30months",
+    "dataset_name": "Brooklyn Restaurant POS + Weather (30 Months \u2014 Real Public Data)",
+    "file_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\datasets\\restaurant_pos_real_30months.csv",
+    "source": "maks-p/restaurant_sales_forecasting (rest_1_sales_weather_merged)",
+    "source_url": "https://github.com/maks-p/restaurant_sales_forecasting",
+    "license_info": "MIT License",
+    "is_synthetic": false,
+    "supports_waste_metrics": false,
+    "duration_label": "~30 Months (Jan 2017 \u2013 Jul 2019)"
+  }
+]
