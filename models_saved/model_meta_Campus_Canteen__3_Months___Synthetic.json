@@ -1,0 +1,261 @@
+{
+  "dataset_name": "Campus Canteen (3 Months \u2014 Synthetic)",
+  "dataset_version": "v1.0",
+  "trained_at": "2026-12-15T06:45:14.327051",
+  "selected_model_name": "Ridge Regression",
+  "best_ml_candidate": "Ridge Regression",
+  "baseline_model_name": "Rolling + Matching Weekday Baseline",
+  "ml_outperformed_baseline": true,
+  "features": [
+    "item_id",
+    "meal_slot",
+    "day_type",
+    "price_band",
+    "event_type",
+    "weather",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "event_flag",
+    "lag_1",
+    "lag_7",
+    "rolling_mean_7",
+    "rolling_mean_14",
+    "matching_weekday_4_mean"
+  ],
+  "hyperparams": {
+    "alpha": 2.0
+  },
+  "leaderboard": [
+    {
+      "Model": "Rolling + Matching Weekday Baseline",
+      "Val MAE": 16.994,
+      "Val RMSE": 21.07,
+      "Test MAE": 16.054,
+      "Test RMSE": 19.779,
+      "Is Baseline": true
+    },
+    {
+      "Model": "Ridge Regression",
+      "Val MAE": 12.08,
+      "Val RMSE": 15.826,
+      "Test MAE": 13.37,
+      "Test RMSE": 16.459,
+      "Is Baseline": false
+    },
+    {
+      "Model": "Random Forest",
+      "Val MAE": 13.616,
+      "Val RMSE": 17.645,
+      "Test MAE": 12.945,
+      "Test RMSE": 16.269,
+      "Is Baseline": false
+    },
+    {
+      "Model": "HistGradientBoosting",
+      "Val MAE": 13.247,
+      "Val RMSE": 16.93,
+      "Test MAE": 12.453,
+      "Test RMSE": 15.184,
+      "Is Baseline": false
+    }
+  ],
+  "val_metrics": {
+    "mae": 12.08,
+    "rmse": 15.826
+  },
+  "test_metrics": {
+    "mae": 13.37,
+    "rmse": 16.459
+  },
+  "baseline_val_metrics": {
+    "mae": 16.994,
+    "rmse": 21.07
+  },
+  "baseline_test_metrics": {
+    "mae": 16.054,
+    "rmse": 19.779
+  },
+  "segmented_errors": {
+    "item_id": [
+      {
+        "item_id": "ITEM_BIRYANI",
+        "count": 14,
+        "mae": 11.86,
+        "rmse": 13.723,
+        "mean_actual": 84.57,
+        "mean_pred": 89.97
+      },
+      {
+        "item_id": "ITEM_CHAPATI",
+        "count": 14,
+        "mae": 10.925,
+        "rmse": 13.407,
+        "mean_actual": 86.79,
+        "mean_pred": 90.98
+      },
+      {
+        "item_id": "ITEM_CURDRICE",
+        "count": 14,
+        "mae": 14.46,
+        "rmse": 17.211,
+        "mean_actual": 68.29,
+        "mean_pred": 66.7
+      },
+      {
+        "item_id": "ITEM_DOSA",
+        "count": 14,
+        "mae": 10.389,
+        "rmse": 11.943,
+        "mean_actual": 108.71,
+        "mean_pred": 104.89
+      },
+      {
+        "item_id": "ITEM_IDLI",
+        "count": 14,
+        "mae": 12.841,
+        "rmse": 15.251,
+        "mean_actual": 113.66,
+        "mean_pred": 113.51
+      },
+      {
+        "item_id": "ITEM_SAMOSA",
+        "count": 14,
+        "mae": 17.097,
+        "rmse": 20.885,
+        "mean_actual": 126.46,
+        "mean_pred": 136.05
+      },
+      {
+        "item_id": "ITEM_SANDWICH",
+        "count": 14,
+        "mae": 8.024,
+        "rmse": 9.801,
+        "mean_actual": 75.4,
+        "mean_pred": 76.89
+      },
+      {
+        "item_id": "ITEM_THALI",
+        "count": 14,
+        "mae": 21.362,
+        "rmse": 24.402,
+        "mean_actual": 138.5,
+        "mean_pred": 152.35
+      }
+    ],
+    "meal_slot": [
+      {
+        "meal_slot": "Breakfast",
+        "count": 28,
+        "mae": 11.615,
+        "rmse": 13.697,
+        "mean_actual": 111.19,
+        "mean_pred": 109.2
+      },
+      {
+        "meal_slot": "Dinner",
+        "count": 14,
+        "mae": 10.925,
+        "rmse": 13.407,
+        "mean_actual": 86.79,
+        "mean_pred": 90.98
+      },
+      {
+        "meal_slot": "Lunch",
+        "count": 42,
+        "mae": 15.894,
+        "rmse": 18.973,
+        "mean_actual": 97.12,
+        "mean_pred": 103.01
+      },
+      {
+        "meal_slot": "Snacks",
+        "count": 28,
+        "mae": 12.56,
+        "rmse": 16.313,
+        "mean_actual": 100.93,
+        "mean_pred": 106.47
+      }
+    ],
+    "day_type": [
+      {
+        "day_type": "Exam",
+        "count": 48,
+        "mae": 11.411,
+        "rmse": 14.046,
+        "mean_actual": 103.76,
+        "mean_pred": 106.21
+      },
+      {
+        "day_type": "Weekday",
+        "count": 32,
+        "mae": 15.701,
+        "rmse": 18.223,
+        "mean_actual": 123.63,
+        "mean_pred": 132.35
+      },
+      {
+        "day_type": "Weekend",
+        "count": 32,
+        "mae": 13.977,
+        "rmse": 17.893,
+        "mean_actual": 71.76,
+        "mean_pred": 72.05
+      }
+    ],
+    "event_flag": [
+      {
+        "event_flag": "0",
+        "count": 112,
+        "mae": 13.37,
+        "rmse": 16.459,
+        "mean_actual": 100.3,
+        "mean_pred": 103.92
+      }
+    ]
+  },
+  "error_examples": [
+    {
+      "service_date": "2026-12-06",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM_THALI",
+      "estimated_demand": 62.0,
+      "ml_pred": 107.95333264976088,
+      "baseline_pred": 112.46857142857144,
+      "abs_error": 45.95333264976088,
+      "event_flag": 0,
+      "day_type": "Weekend"
+    },
+    {
+      "service_date": "2026-12-12",
+      "meal_slot": "Lunch",
+      "item_id": "ITEM_THALI",
+      "estimated_demand": 87.0,
+      "ml_pred": 126.97505279938869,
+      "baseline_pred": 127.07000000000002,
+      "abs_error": 39.97505279938869,
+      "event_flag": 0,
+      "day_type": "Weekend"
+    },
+    {
+      "service_date": "2026-12-04",
+      "meal_slot": "Snacks",
+      "item_id": "ITEM_SAMOSA",
+      "estimated_demand": 99.0,
+      "ml_pred": 137.6103180483123,
+      "baseline_pred": 142.97714285714284,
+      "abs_error": 38.61031804831231,
+      "event_flag": 0,
+      "day_type": "Exam"
+    }
+  ],
+  "split_info": {
+    "train_rows": 496,
+    "val_rows": 112,
+    "test_rows": 112,
+    "train_range": "2026-09-16 to 2026-11-16",
+    "val_range": "2026-11-17 to 2026-11-30",
+    "test_range": "2026-12-01 to 2026-12-14"
+  },
+  "artifact_path": "C:\\Users\\Udaya Kumari R\\Downloads\\M-Project_02\\smart-canteen-food-waste-planner\\models_saved\\model_bundle_Campus_Canteen__3_Months___Synthetic.joblib"
+}

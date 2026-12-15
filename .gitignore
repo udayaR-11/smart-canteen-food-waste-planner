@@ -14,7 +14,13 @@ env/
 *.key
 *.pem
 
-# Local runtime artifacts
+# Local runtime artifacts & SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
 *.log
 .DS_Store
 Thumbs.db
